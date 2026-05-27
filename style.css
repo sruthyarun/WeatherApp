@@ -1,0 +1,33 @@
+.container {
+    background-color: #d0dde9;
+    padding: 20px;
+    width: 500px;
+    align-items: center;
+    border-radius: 10px;
+    color: #434262;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 50px;
+    font-family: 'Poppins', sans-serif;
+}
+
+#cityInput {
+    border-radius: 5px 0 0 5px;
+}
+
+button {
+    background-image: url('images.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    border: none;
+    width: 40px;
+    border-radius: 0 5px 5px 0;
+}
+
+button:focus {
+    outline: none;
+}
+
+p {
+    font-size: 17px;
+}
